@@ -12,7 +12,7 @@
 <p><a href="https://github.com/rasuloasisbyte">GitHub</a> · <a href="mailto:rasuloasisbyte@gmail.com">Email</a> · <a href="https://linkedin.com/in/rasuloasisbyte">LinkedIn</a></p>
 </td>
 <td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/185680041?u=be6a45f4bfab7c28526d4f2c64a69634b47ee40f&amp;v=4" width="180" alt="Rasul Ahmed Khan GitHub avatar" style="border-radius: 50%;"](https://blog.lambdaclass.com/efene-an-erlang-vm-language-that-embraces-the-python-zen/>
+<img src="https://blog.lambdaclass.com/images/max/2000/1-Y6aaUiw3qoh372nY7WNzJg.png" width="220" alt="Erlang BEAM Engineering" style="border-radius: 12px;" />
 </td>
 </tr>
 </table>
@@ -57,7 +57,7 @@
 <p>Real-time monitoring dashboard for distributed Erlang nodes. Streams process mailbox lengths, scheduler utilization, memory allocation, and netsplit alerts over WebSockets (Cowboy) into a live web UI.</p>
 <p><strong>Architecture Highlights:</strong></p>
 <ul>
-  <li>Distributed node autodiscovery & heartbeat pings</li>
+  <li>Distributed node autodiscovery &amp; heartbeat pings</li>
   <li>Real-time process inspection via <code>:observer</code> telemetry primitives</li>
   <li>Websocket multiplexing for ultra-low overhead live UI updates</li>
 </ul>
@@ -80,7 +80,7 @@
 
 <tr>
 <td width="55%" valign="top">
-<h3>2. OTP Real-Time Messaging & Job Queue Board</h3>
+<h3>2. OTP Real-Time Messaging &amp; Job Queue Board</h3>
 <p>Fault-tolerant distributed task queue and message broker built with OTP supervision trees, rate limiting, and dead-letter retries. Paired with a live queue dashboard tracking throughput, retry rates, and p95/p99 latency spikes.</p>
 <p><strong>Architecture Highlights:</strong></p>
 <ul>
@@ -156,4 +156,22 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=rasuloasisbyte&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F185680041%3Fu%3Dbe6a45f4bfab7c28526d4f2c64a69634b47ee40f%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="
+  <img src="https://www.gitskins.com/api/section/heatmap?username=rasuloasisbyte&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F185680041%3Fu%3Dbe6a45f4bfab7c28526d4f2c64a69634b47ee40f%26v=4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Rasul Ahmed Khan contribution activity" />
+</picture>
+</p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="66%" valign="middle">
+<h2>Let’s talk about the next build</h2>
+<p>Open to conversations around distributed systems, Erlang/OTP backends, messaging architectures, and real-time operations.</p>
+</td>
+<td width="34%" valign="middle" align="right">
+<a href="https://github.com/rasuloasisbyte">GitHub Profile →</a>
+</td>
+</tr>
+</table>
+
+<p align="center"><sub><em>"Let it crash" is an engineering discipline, not an excuse.</em></sub></p>
