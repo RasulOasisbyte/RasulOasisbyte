@@ -12,7 +12,7 @@
 <p><a href="https://github.com/rasuloasisbyte">GitHub</a> · <a href="mailto:rasuloasisbyte@gmail.com">Email</a> · <a href="https://linkedin.com/in/rasuloasisbyte">LinkedIn</a></p>
 </td>
 <td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/185680041?u=be6a45f4bfab7c28526d4f2c64a69634b47ee40f&amp;v=4" width="180" alt="Rasul Ahmed Khan GitHub avatar" style="border-radius: 50%;" />
+<img src="https://avatars.githubusercontent.com/u/185680041?u=be6a45f4bfab7c28526d4f2c64a69634b47ee40f&amp;v=4" width="180" alt="Rasul Ahmed Khan GitHub avatar" style="border-radius: 50%;"](https://blog.lambdaclass.com/efene-an-erlang-vm-language-that-embraces-the-python-zen/>
 </td>
 </tr>
 </table>
